@@ -1,5 +1,5 @@
-# Welcome
-This is the AyEDrepo Wiki.
+# Welcome to the AyED wiki
+![AyEDlogo](https://ayed.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fb79a8295-b417-449e-a3ee-edeaed0cf92f%2Fayed1Icon-trans.png?table=block&id=42771f3d-fc00-4055-84a2-359920a5f84d&spaceId=d2657d6f-eebc-4aa0-83c3-092b4a1d6580&width=250&userId=&cache=v2)
 ### Exercises
 You can find the __exercises__ for each practical assignment by __browsing the folders__ in the repository with the corresponding name for each one. Within each folder, there will be files used to solve the __assignments__. In the case of C programming language exercises, there will be a separate file with instructions in addition to those needed to fulfill the given prompts.
 ### Why I use English?
