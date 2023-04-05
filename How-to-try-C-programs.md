@@ -3,7 +3,9 @@ In order to compile and run the C programs in this repository, you will need to 
 
 [How to install and setup CodeBlocks (with all you need)](https://www.youtube.com/watch?v=GWJqsmitR2I)
 
-Once you have CodeBlocks installed, follow these ### steps:
+Once you have CodeBlocks installed, follow these steps:
+
+### Steps
 
 1. Open CodeBlocks and create a new c/c++ file. You can do this by clicking on "File" in the menu bar, then selecting "New" and "File...".
 
